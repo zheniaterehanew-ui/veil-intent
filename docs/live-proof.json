@@ -1,0 +1,113 @@
+{
+  "generatedAt": "2026-12-23T14:36:01.055Z",
+  "apiBase": "https://1click.chaindefuser.com",
+  "partnerJwtConfigured": false,
+  "tokenCount": 46,
+  "featuredPricesUsd": {
+    "BNB": 446.93,
+    "ZEC": 709.81,
+    "wNEAR": 2.15
+  },
+  "confidentialPlan": {
+    "totalAtomic": "2500000000000000000",
+    "totalFormatted": "2.5",
+    "decimals": 18,
+    "trancheCount": 3,
+    "confidentiality": "advanced",
+    "naiveLinkabilityScore": 94,
+    "protectedLinkabilityScore": 24,
+    "privacyGainPct": 74,
+    "tranches": [
+      {
+        "trancheIndex": 1,
+        "weightBps": 4370,
+        "atomicAmount": "1092500000000000000",
+        "formattedAmount": "1.0925",
+        "delaySeconds": 0,
+        "confidentiality": "advanced"
+      },
+      {
+        "trancheIndex": 2,
+        "weightBps": 3490,
+        "atomicAmount": "872500000000000000",
+        "formattedAmount": "0.8725",
+        "delaySeconds": 75,
+        "confidentiality": "advanced"
+      },
+      {
+        "trancheIndex": 3,
+        "weightBps": 2140,
+        "atomicAmount": "535000000000000000",
+        "formattedAmount": "0.535",
+        "delaySeconds": 134,
+        "confidentiality": "advanced"
+      }
+    ],
+    "planSha256": "0c8f8138a30885f40cb8371c11ad41f4d37fe0396926e5409f10459162ca4c4e",
+    "quotedTranches": [
+      {
+        "trancheIndex": 1,
+        "weightBps": 4370,
+        "atomicAmount": "1092500000000000000",
+        "formattedAmount": "1.0925",
+        "delaySeconds": 0,
+        "confidentiality": "advanced",
+        "amountOutFormatted": "0.6918743",
+        "amountOutUsd": "488.271025000000",
+        "minAmountOut": "68495555",
+        "timeEstimateSec": 35,
+        "solverSignature": "ed25519:2cyULa2G7kHfqTAE2r8W9xnyGVRJK1hZ4bwF1r9wERYBHuRvGLRavpXktow6rbLJi5pjYiQy5wrarVsCrXd6TqG1",
+        "correlationId": "ded89c83-5821-4356-9c96-42ae92525ac3",
+        "quotedAt": "2026-12-23T14:36:01.183Z"
+      },
+      {
+        "trancheIndex": 2,
+        "weightBps": 3490,
+        "atomicAmount": "872500000000000000",
+        "formattedAmount": "0.8725",
+        "delaySeconds": 75,
+        "confidentiality": "advanced",
+        "amountOutFormatted": "0.55294021",
+        "amountOutUsd": "389.946425000000",
+        "minAmountOut": "54741080",
+        "timeEstimateSec": 35,
+        "solverSignature": "ed25519:4hRVnRmVnh6E5rB4UoyU5B8svhisgor5GNwyeLRyAiq2TC8NgPA35F5tGaCGdG5isV1TqKhtwWTF7F17QesapsRg",
+        "correlationId": "8b4685f2-d18a-4f25-86cd-6c5ff45211ad",
+        "quotedAt": "2026-12-23T14:36:01.578Z"
+      },
+      {
+        "trancheIndex": 3,
+        "weightBps": 2140,
+        "atomicAmount": "535000000000000000",
+        "formattedAmount": "0.535",
+        "delaySeconds": 134,
+        "confidentiality": "advanced",
+        "amountOutFormatted": "0.3392182",
+        "amountOutUsd": "239.107550000000",
+        "minAmountOut": "33582601",
+        "timeEstimateSec": 35,
+        "solverSignature": "ed25519:4yYRskWkfvFQQMJcdDQNabmfmB3JxuCdrfoxzmfbVMgT1SKF4TRhNitopwfoYdkhRqUGwN6u9DQ71fPFcWTmfEC4",
+        "correlationId": "5821f249-9de9-4e20-a54b-04d6fa6d0045",
+        "quotedAt": "2026-12-23T14:36:01.976Z"
+      }
+    ]
+  },
+  "bnbToNearUsdcQuote": {
+    "amountInBnb": "1.0",
+    "amountOutUsdc": "444.341004",
+    "amountOutUsd": "444.117056133984",
+    "timeEstimateSec": 37,
+    "solverSignature": "ed25519:25LjvLqEXGvv6L7cfb3VTM2kZpxdfyYLVkCBZpaoki3PUFbE25Y7bEFG4ruCDhCTtU86iVArncCtNGvBiHMuTrfy",
+    "correlationId": "2c438ffc-5e06-4e9f-b6de-8216f7b4b0ae"
+  },
+  "zcashShieldedProof": {
+    "classification": {
+      "address": "u1q7x9p2m4k8v3n5r6t2w8y4z9c3d5f7g2h8j4k6m9n2p5q7r3s8t4v6w2x9y3z5a7b9c4d6e8f2g5h7j9k3m6n8p2q4r6s8t2v4w6x8y2z4",
+      "type": "UNIFIED_SHIELDED",
+      "isShielded": true,
+      "privacyGrade": "A+",
+      "recommendation": "Unified Address (Orchard/Sapling): optimal shielded privacy for ZEC <-> BNB Chain settlement."
+    },
+    "zip321Uri": "zcash:u1q7x9p2m4k8v3n5r6t2w8y4z9c3d5f7g2h8j4k6m9n2p5q7r3s8t4v6w2x9y3z5a7b9c4d6e8f2g5h7j9k3m6n8p2q4r6s8t2v4w6x8y2z4?amount=1.584033&memo=VmVpbEludGVudCBDb25maWRlbnRpYWwgU2V0dGxlbWVudCB8IFBsYW4gMGM4ZjgxMzhhMzA4&label=VeilIntent%20Shielded%20ZEC%20Treasury"
+  }
+}
